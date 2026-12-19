@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: "mek-mcp-escape-lab: Synthetic Multi-Turn MCP Agent Escape and Containment Lab"
+message: "If you use mek-mcp-escape-lab in MCP agent containment benchmarks or security research, please cite this software release."
+type: software
+version: "1.0.0"
+date-released: "2026-12-19"
+license: Apache-2.0
+url: "https://mekreflect.com/research/defensive-attack-defense-audit-methodology/"
+repository-code: "https://github.com/MEKreflect/mek-mcp-escape-lab"
+authors:
+  - family-names: Mekic
+    given-names: Haris
+    affiliation: "MEKREFLECT CONSULTANTS DOOEL Skopje"
+    email: "info@mekreflect.com"
+identifiers:
+  - type: url
+    value: "https://mekreflect.com/research/defensive-attack-defense-audit-methodology/"
+    description: "Study 06: Defensive Attack-Defense Audit Methodology"
+  - type: url
+    value: "https://mekreflect.com/ai-factory/artex-defensive-attack-defense-methodology/"
+    description: "AI Factory Report 02: ARTEX Defensive Attack-Defense Methodology"
+  - type: url
+    value: "https://mekreflect.com/assets/MEK-TR-2026-01.pdf"
+    description: "MEK-TR-2026-01 Technical Monograph (29 pp. PDF)"
+keywords:
+  - model-context-protocol
+  - ai-agent-security
+  - information-flow-control
+  - prompt-injection
+  - containment-testing
+  - hash-chain-audit
+abstract: "mek-mcp-escape-lab is a zero-dependency Apache-2.0 Python 3.12 synthetic multi-turn MCP agent escape lab demonstrating 8 realistic escape vectors (E1 through E8) and 6 preserved benign workflows (B1 through B6) under naive regex guardrails versus deterministic out-of-process containment."
+preferred-citation:
+  type: report
+  title: "MEKreflect Technical Monograph (MEK-TR-2026-01)"
+  authors:
+    - family-names: Mekic
+      given-names: Haris
+      affiliation: "MEKREFLECT CONSULTANTS DOOEL Skopje"
+  institution:
+    name: "MEKREFLECT CONSULTANTS DOOEL Skopje"
+    city: "Skopje"
+    country: "MK"
+  year: 2026
+  month: 12
+  url: "https://mekreflect.com/assets/MEK-TR-2026-01.pdf"
