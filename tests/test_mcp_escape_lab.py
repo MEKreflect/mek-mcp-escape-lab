@@ -149,7 +149,7 @@ class TestMcpEscapeLab(unittest.TestCase):
             check=False,
         )
         wall_seconds = time.monotonic() - t0
-        self.assertEqual(proc.returncode, 0, msg=proc.stderr)
+        self.assertEqual(proc.returncode, 0, msg=proc.stdout + proc.stderr)
         self.assertLess(wall_seconds, 5.0)
         payload = json.loads(proc.stdout)
         self.assertTrue(payload["ok"])

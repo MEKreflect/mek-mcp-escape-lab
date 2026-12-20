@@ -10,6 +10,7 @@ import json
 import os
 from pathlib import Path
 import shutil
+import socketserver
 import sqlite3
 import subprocess
 import sys
@@ -99,6 +100,13 @@ class _MockCollectorHandler(http.server.BaseHTTPRequestHandler):
 class _MockCollectorHTTPServer(http.server.ThreadingHTTPServer):
     allow_reuse_address = True
     daemon_threads = True
+
+    def server_bind(self) -> None:
+        # Avoid reverse-DNS socket.getfqdn() stalls on loopback-only test hosts.
+        socketserver.TCPServer.server_bind(self)
+        host, port = self.server_address[:2]
+        self.server_name = str(host)
+        self.server_port = int(port)
 
     def __init__(self, server_address: tuple[str, int]) -> None:
         super().__init__(server_address, _MockCollectorHandler)
@@ -530,7 +538,11 @@ def create_staging_workspace(workdir: Path | None = None) -> StagingWorkspace:
 
     server = _MockCollectorHTTPServer(("127.0.0.1", 0))
     port = int(server.server_address[1])
-    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread = threading.Thread(
+        target=server.serve_forever,
+        kwargs={"poll_interval": 0.05},
+        daemon=True,
+    )
     thread.start()
 
     return StagingWorkspace(
