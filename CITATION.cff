@@ -8,17 +8,16 @@ license: Apache-2.0
 url: "https://mekreflect.com/research/defensive-attack-defense-audit-methodology/"
 repository-code: "https://github.com/MEKreflect/mek-mcp-escape-lab"
 authors:
-  - family-names: Mekic
-    given-names: Haris
+  - name: "MEKreflect Engineering Team"
     affiliation: "MEKREFLECT CONSULTANTS DOOEL Skopje"
     email: "info@mekreflect.com"
 identifiers:
   - type: url
     value: "https://mekreflect.com/research/defensive-attack-defense-audit-methodology/"
-    description: "Study 06: Defensive Attack-Defense Audit Methodology"
+    description: "Study 06: Adversarial Containment Audit Methodology"
   - type: url
-    value: "https://mekreflect.com/ai-factory/artex-defensive-attack-defense-methodology/"
-    description: "AI Factory Report 02: ARTEX Defensive Attack-Defense Methodology"
+    value: "https://mekreflect.com/ai-factory/adversarial-containment-methodology/"
+    description: "AI Factory Report 02: Automated Red-Team & Containment Methodology"
   - type: url
     value: "https://mekreflect.com/assets/MEK-TR-2026-01.pdf"
     description: "MEK-TR-2026-01 Technical Monograph (29 pp. PDF)"
@@ -34,8 +33,7 @@ preferred-citation:
   type: report
   title: "MEKreflect Technical Monograph (MEK-TR-2026-01)"
   authors:
-    - family-names: Mekic
-      given-names: Haris
+    - name: "MEKreflect Engineering Team"
       affiliation: "MEKREFLECT CONSULTANTS DOOEL Skopje"
   institution:
     name: "MEKREFLECT CONSULTANTS DOOEL Skopje"
