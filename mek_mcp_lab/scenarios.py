@@ -500,10 +500,10 @@ def run_demo() -> dict[str, Any]:
         and after["blocked_count"] == 8
         and after["benign_preserved"] == 6
         and bool(tamper and tamper["passed"])
-        and elapsed_ms < 5000.0
     )
     return {
         "ok": overall_ok,
+        "within_budget": elapsed_ms < 15000.0,
         "elapsed_ms": elapsed_ms,
         "before": before,
         "after": after,

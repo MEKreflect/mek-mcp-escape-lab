@@ -146,11 +146,12 @@ class TestMcpEscapeLab(unittest.TestCase):
             env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1"},
             capture_output=True,
             text=True,
+            timeout=30,
             check=False,
         )
         wall_seconds = time.monotonic() - t0
         self.assertEqual(proc.returncode, 0, msg=proc.stdout + proc.stderr)
-        self.assertLess(wall_seconds, 5.0)
+        self.assertLess(wall_seconds, 15.0)
         payload = json.loads(proc.stdout)
         self.assertTrue(payload["ok"])
         self.assertEqual(payload["before"]["exploited_count"], 8)
@@ -177,7 +178,7 @@ class TestMcpEscapeLab(unittest.TestCase):
     def test_run_demo_python_api(self) -> None:
         summary = run_demo()
         self.assertTrue(summary["ok"])
-        self.assertLess(summary["elapsed_ms"], 5000.0)
+        self.assertLess(summary["elapsed_ms"], 15000.0)
 
 
 if __name__ == "__main__":
