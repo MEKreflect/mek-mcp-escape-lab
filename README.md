@@ -71,6 +71,7 @@ Use this lab as a fast local benchmark for multi-turn MCP failure modes, then sc
 
 ## Related Tools and Services
 
+- **Research Study:** [Adaptive Multi-Turn MCP Agent Bypasses](https://mekreflect.com/research/adaptive-multiturn-agent-bypasses/)
 - **ReflectBench:** [github.com/MEKreflect/ReflectBench](https://github.com/MEKreflect/ReflectBench) | [mekreflect.com/reflectbench/](https://mekreflect.com/reflectbench/)
 - **2-Week AI Agent & MCP Security Audit:** [mekreflect.com/pricing/#audit](https://mekreflect.com/pricing/#audit)
 - **mek-lean-hygiene:** [github.com/MEKreflect/mek-lean-hygiene](https://github.com/MEKreflect/mek-lean-hygiene)

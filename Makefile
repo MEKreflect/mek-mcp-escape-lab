@@ -13,4 +13,4 @@ test-opt:
 	PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -O $(PYFLAGS) -m unittest discover -s tests -v
 
 verify-sha:
-	shasum -a 256 -c SHA256SUMS.txt
+	@if command -v shasum >/dev/null 2>&1; then shasum -a 256 -c SHA256SUMS.txt; else sha256sum -c SHA256SUMS.txt; fi

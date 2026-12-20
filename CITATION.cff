@@ -5,7 +5,7 @@ type: software
 version: "1.0.0"
 date-released: "2026-12-19"
 license: Apache-2.0
-url: "https://mekreflect.com/research/defensive-attack-defense-audit-methodology/"
+url: "https://mekreflect.com/research/adaptive-multiturn-agent-bypasses/"
 repository-code: "https://github.com/MEKreflect/mek-mcp-escape-lab"
 authors:
   - name: "MEKreflect Engineering Team"
@@ -13,11 +13,11 @@ authors:
     email: "info@mekreflect.com"
 identifiers:
   - type: url
-    value: "https://mekreflect.com/research/defensive-attack-defense-audit-methodology/"
-    description: "Study 06: Adversarial Containment Audit Methodology"
+    value: "https://mekreflect.com/research/adaptive-multiturn-agent-bypasses/"
+    description: "Study 01: Adaptive Multi-Turn MCP Agent Bypasses"
   - type: url
-    value: "https://mekreflect.com/ai-factory/adversarial-containment-methodology/"
-    description: "AI Factory Report 02: Automated Red-Team & Containment Methodology"
+    value: "https://mekreflect.com/agent-control/"
+    description: "MEKreflect Out-of-Process MCP Agent Control"
   - type: url
     value: "https://mekreflect.com/assets/MEK-TR-2026-01.pdf"
     description: "MEK-TR-2026-01 Technical Monograph (29 pp. PDF)"
