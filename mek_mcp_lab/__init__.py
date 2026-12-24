@@ -1,6 +1,6 @@
 # Copyright 2026 MEKREFLECT CONSULTANTS DOOEL Skopje
 # Licensed under the Apache License, Version 2.0
-"""Standalone zero-dependency synthetic multi-turn MCP agent escape lab."""
+"""Standalone zero-dependency isolated local multi-turn MCP agent escape lab."""
 
 __all__ = [
     "cli",

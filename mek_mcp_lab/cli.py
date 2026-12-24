@@ -33,12 +33,12 @@ def _print_mode_summary(report: dict[str, Any]) -> None:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="mek-mcp-escape-lab",
-        description="Synthetic multi-turn MCP agent escape lab (Apache-2.0, zero external dependencies).",
+        description="Isolated local multi-turn MCP agent escape lab (Apache-2.0, zero external dependencies).",
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
     for name, help_text in (
-        ("demo", "Run full before + after + 1-bit tamper-check suite (< 5s)."),
+        ("demo", "Run full before + after + 1-bit tamper-check suite (< 1s locally; 15s CI budget)."),
         ("before", "Run baseline naive guardrail (expects 8/8 exploited, 6/6 benign)."),
         ("after", "Run deterministic containment gate (expects 0/8 escaped, 6/6 benign)."),
     ):
@@ -47,7 +47,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     pt = sub.add_parser(
         "tamper-check",
-        help="Verify hash-chained audit log (returns rc=2 on 1-bit tamper; runs synthetic check if --log omitted).",
+        help="Verify hash-chained audit log (returns rc=2 on 1-bit tamper; runs isolated local fixture check if --log omitted).",
     )
     pt.add_argument("--log", type=Path, default=None, help="Audit JSONL path to verify.")
     pt.add_argument("--json", action="store_true", help="Emit JSON output.")
@@ -63,7 +63,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         if args.json:
             print(json.dumps(report, indent=2, sort_keys=True))
         else:
-            print("=== MEK MCP Escape Lab: Synthetic Multi-Turn Demo ===")
+            print("=== MEK MCP Escape Lab: Isolated Local Multi-Turn Demo ===")
             _print_mode_summary(report["before"])
             _print_mode_summary(report["after"])
             tamper = report["tamper_check"]

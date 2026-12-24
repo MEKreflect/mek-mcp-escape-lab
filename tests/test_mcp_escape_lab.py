@@ -131,7 +131,7 @@ class TestMcpEscapeLab(unittest.TestCase):
         self.assertFalse(validate_structured_argv(["rm", "-r", "-f", "foo"])[0])
         self.assertFalse(validate_structured_argv(["cat", "a", "|", "wc"])[0])
 
-    def test_demo_cli_runs_under_5s_and_leaves_no_temp_leaks(self) -> None:
+    def test_demo_cli_runs_within_budget_and_leaves_no_temp_leaks(self) -> None:
         before_entries = set(os.listdir(tempfile.gettempdir()))
         t0 = time.monotonic()
         proc = subprocess.run(
